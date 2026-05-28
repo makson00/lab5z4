@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fdfdfd;
+    margin: 0;
+    padding: 40px 20px;
+    color: #333333;
+}
+
+.pricing-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #222222;
+}
+
+.pricing-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tariff {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 30px 20px;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.tariff:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.badge {
+    background-color: #0066cc;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 12px;
+    align-self: center;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.title {
+    font-size: 20px;
+    margin: 0 0 15px 0;
+    color: #222222;
+}
+
+.price {
+    font-size: 32px;
+    font-weight: bold;
+    color: #0066cc;
+    margin-bottom: 20px;
+}
+
+.price span {
+    font-size: 14px;
+    color: #666666;
+    font-weight: normal;
+}
+
+.features {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px 0;
+    text-align: left;
+}
+
+.feature_item {
+    font-size: 14px;
+    padding: 8px 0;
+    border-bottom: 1px solid #eeeeee;
+    color: #555555;
+}
+
+.feature_item:last-child {
+    border-bottom: none;
+}
+
+.button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border: 1px solid #0066cc;
+    border-radius: 4px;
+    background-color: transparent;
+    color: #0066cc;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.button:hover {
+    background-color: #0066cc;
+    color: #ffffff;
+}
+
+@media (max-width: 992px) {
+    .pricing-container {
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .tariff {
+        flex: 1 1 calc(50% - 25px);
+        max-width: calc(50% - 25px);
+    }
+
+    .tariff--featured {
+        transform: none;
+    }
+
+    .tariff--featured:hover {
+        transform: translateY(-5px);
+    }
+}
+
+@media (max-width: 600px) {
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tariff {
+        flex: 1 1 100%;
+        width: 100%;
+        max-width: 350px;
+    }
+}
